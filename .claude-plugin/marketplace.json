@@ -3,7 +3,7 @@
   "name": "vakiko",
   "description": "Official Vakiko travel planning and itinerary validation plugin.",
   "owner": {
-    "name": "Ilayaraja S",
+    "name": "ilayaraja97",
     "url": "https://vakiko.app"
   },
   "plugins": [
@@ -12,7 +12,7 @@
       "description": "Plan, edit, and validate travel itineraries against real logistics, opening hours, and travel facts.",
       "version": "1.0.0",
       "author": {
-        "name": "Ilayaraja S",
+        "name": "ilayaraja97",
         "url": "https://vakiko.app"
       },
       "source": "./"

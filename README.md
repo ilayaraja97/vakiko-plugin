@@ -15,6 +15,8 @@ vakiko-plugin/
 ├── .agents/
 │   └── plugins/
 │       └── marketplace.json        # Local Codex/ChatGPT marketplace catalog
+├── assets/
+│   └── logo/                       # Icons, logo & wordmark, for light and dark backgrounds
 └── skills/
     ├── brainstorm-trip/SKILL.md    # Structured discovery & preference capture
     ├── plan-and-edit-trip/SKILL.md # Knowledge lookup, draft/import, targeted edits
@@ -23,10 +25,10 @@ vakiko-plugin/
 
 ## Installing in Claude Code
 
-Once published to a public GitHub repository (e.g. `your-org/vakiko-plugin`):
+Once published to a public GitHub repository (`ilayaraja97/vakiko-plugin`):
 
 ```text
-/plugin marketplace add your-org/vakiko-plugin
+/plugin marketplace add ilayaraja97/vakiko-plugin
 /plugin install vakiko@vakiko
 ```
 
@@ -39,7 +41,7 @@ Once published to a public GitHub repository (e.g. `your-org/vakiko-plugin`):
 
 ### ChatGPT & Codex Plugin Directory
 
-1. Add any optional icon/logo assets under `assets/` and reference them in `plugin.json` if desired.
-2. Create a ZIP archive of the plugin root containing `plugin.json`, `mcp.json`, `skills/`, and any `assets/`.
+1. Logos are referenced under `extensions.com.openai.interface` in `plugin.json`.
+2. Create a ZIP archive of the plugin root containing `plugin.json`, `mcp.json`, `skills/`, and `assets/`.
 3. Upload the ZIP in the [OpenAI Plugins dashboard](https://platform.openai.com/plugins).
 4. Complete domain verification for `https://mcp.vakiko.app/mcp` (hosting `/.well-known/openai-apps-challenge` if requested by the portal) and submit for review.
