@@ -20,6 +20,6 @@
   "privacyPolicyUrl": "https://vakiko.app/privacy",
   "termsOfServiceUrl": "https://vakiko.app/terms",
   "repository": "https://github.com/ilayaraja97/vakiko-plugin",
-  "supportUrl": "mailto:support@vakiko.app",
+  "supportUrl": "https://github.com/ilayaraja97/vakiko-plugin/issues",
   "documentationUrl": "https://github.com/ilayaraja97/vakiko-plugin#readme"
 }
