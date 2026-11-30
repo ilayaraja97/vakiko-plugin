@@ -18,5 +18,8 @@
   "skills": "./skills/",
   "icon": "./assets/logo/icon.png",
   "privacyPolicyUrl": "https://vakiko.app/privacy",
-  "termsOfServiceUrl": "https://vakiko.app/terms"
+  "termsOfServiceUrl": "https://vakiko.app/terms",
+  "repository": "https://github.com/ilayaraja97/vakiko-plugin",
+  "supportUrl": "https://github.com/ilayaraja97/vakiko-plugin/issues",
+  "documentationUrl": "https://github.com/ilayaraja97/vakiko-plugin#readme"
 }

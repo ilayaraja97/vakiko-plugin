@@ -25,8 +25,11 @@
         "composerIcon": "./assets/logo/icon.png",
         "composerIconDark": "./assets/logo/icon-dark.png",
         "privacyPolicyURL": "https://vakiko.app/privacy",
-        "termsOfServiceURL": "https://vakiko.app/terms"
+        "termsOfServiceURL": "https://vakiko.app/terms",
+        "supportURL": "https://github.com/ilayaraja97/vakiko-plugin/issues",
+        "websiteURL": "https://vakiko.app"
       }
     }
-  }
+  },
+  "repository": "https://github.com/ilayaraja97/vakiko-plugin"
 }
