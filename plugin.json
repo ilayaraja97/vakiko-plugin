@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "Plan, edit, and validate travel itineraries against real logistics, opening hours, and travel facts.",
   "author": {
-    "name": "Vakiko",
+    "name": "ilayaraja97",
     "url": "https://vakiko.app"
   },
   "homepage": "https://vakiko.app",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": [
     "travel",
     "itinerary",
@@ -16,5 +16,17 @@
     "mcp"
   ],
   "mcpServers": "./mcp.json",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "logo": "./assets/logo/icon.png",
+        "logoDark": "./assets/logo/icon-dark.png",
+        "composerIcon": "./assets/logo/icon.png",
+        "composerIconDark": "./assets/logo/icon-dark.png",
+        "privacyPolicyURL": "https://vakiko.app/privacy",
+        "termsOfServiceURL": "https://vakiko.app/terms"
+      }
+    }
+  }
 }
