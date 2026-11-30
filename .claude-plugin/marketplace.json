@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vakiko",
+  "description": "Official Vakiko travel planning and itinerary validation plugin.",
+  "owner": {
+    "name": "Ilayaraja S",
+    "url": "https://vakiko.app"
+  },
+  "plugins": [
+    {
+      "name": "vakiko",
+      "description": "Plan, edit, and validate travel itineraries against real logistics, opening hours, and travel facts.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ilayaraja S",
+        "url": "https://vakiko.app"
+      },
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vakiko": {
+      "type": "http",
+      "url": "https://mcp.vakiko.app/mcp"
+    }
+  }
+}

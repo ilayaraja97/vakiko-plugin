@@ -1,0 +1,19 @@
+{
+  "name": "vakiko",
+  "version": "1.0.0",
+  "description": "Plan, edit, and validate travel itineraries against real logistics, opening hours, and travel facts.",
+  "author": {
+    "name": "Ilayaraja S",
+    "url": "https://vakiko.app"
+  },
+  "homepage": "https://vakiko.app",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "itinerary",
+    "trip-planning",
+    "validation"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}
