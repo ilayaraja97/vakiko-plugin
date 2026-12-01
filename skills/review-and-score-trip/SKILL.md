@@ -5,7 +5,7 @@ description: Validate, score, and resolve findings on a Vakiko trip itinerary. U
 
 # Review, Score & Resolve Findings
 
-Use Vakiko's deterministic checks and scoring tools to catch real-world logistics issues (opening hours, transfers, dates, constraints) and guide fixes.
+Use Vakiko's checks and AI scoring to catch real-world logistics issues (opening hours, transfers, dates, constraints) and guide fixes.
 
 ## Workflow
 

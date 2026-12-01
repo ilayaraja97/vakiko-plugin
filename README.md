@@ -1,6 +1,6 @@
 # Vakiko Plugin
 
-Official [Vakiko](https://vakiko.app) plugin for **Claude** and **ChatGPT / Codex**. Connects to Vakiko's remote MCP server (`https://mcp.vakiko.app/mcp`) and bundles workflow skills for travel brainstorming, itinerary planning and editing, and deterministic logistics validation.
+Official [Vakiko](https://vakiko.app) plugin for **Claude** and **ChatGPT / Codex**. Connects to Vakiko's remote MCP server (`https://mcp.vakiko.app/mcp`) and bundles workflow skills for travel brainstorming, itinerary planning and editing, and logistics checks and AI scoring.
 
 ## Contents
 

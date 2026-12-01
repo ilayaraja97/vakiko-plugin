@@ -1,9 +1,9 @@
 {
   "name": "vakiko",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan, edit, and validate travel itineraries against real logistics, opening hours, and travel facts.",
   "author": {
-    "name": "ilayaraja97",
+    "name": "Vakiko",
     "url": "https://vakiko.app"
   },
   "homepage": "https://vakiko.app",
@@ -26,7 +26,7 @@
         "composerIconDark": "./assets/logo/icon-dark.png",
         "privacyPolicyURL": "https://vakiko.app/privacy",
         "termsOfServiceURL": "https://vakiko.app/terms",
-        "supportURL": "https://github.com/ilayaraja97/vakiko-plugin/issues",
+        "supportURL": "https://vakiko.app/support",
         "websiteURL": "https://vakiko.app"
       }
     }
