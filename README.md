@@ -41,7 +41,8 @@ Once published to a public GitHub repository (`ilayaraja97/vakiko-plugin`):
 
 ### ChatGPT & Codex Plugin Directory
 
-1. Logos are referenced under `extensions.com.openai.interface` in `plugin.json`.
-2. Create a ZIP archive of the plugin root containing `plugin.json`, `mcp.json`, `skills/`, and `assets/`.
-3. Upload the ZIP in the [OpenAI Plugins dashboard](https://platform.openai.com/plugins).
-4. Complete domain verification for `https://mcp.vakiko.app/mcp` (hosting `/.well-known/openai-apps-challenge` if requested by the portal) and submit for review.
+1. Create a ZIP with `plugin.json`, `mcp.json`, `skills/`, and `assets/` at the archive root.
+2. Upload it through **With MCP** in the [OpenAI Plugins dashboard](https://platform.openai.com/plugins), using Vakiko's verified developer identity.
+3. Connect `https://mcp.vakiko.app/mcp`, complete the domain verification challenge shown in the dashboard, and scan the hosted tools.
+4. Run the five positive and three negative cases from `plugin.json` in ChatGPT. Record the actual workflow and add the reviewer-accessible video URL. Provide demo account access through the dashboard if sign-in is required.
+5. Resolve the dashboard findings and [submit the draft for review](https://developers.openai.com/plugins/deploy/submission).
