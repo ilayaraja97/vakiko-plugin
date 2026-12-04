@@ -16,33 +16,31 @@ vakiko-plugin/
 │   └── plugins/
 │       └── marketplace.json        # Local Codex/ChatGPT marketplace catalog
 ├── assets/
-│   └── logo/                       # Icons, logo & wordmark, for light and dark backgrounds
+│   └── logo/                       # Plugin icons, for light and dark backgrounds
 └── skills/
     ├── brainstorm-trip/SKILL.md    # Structured discovery & preference capture
     ├── plan-and-edit-trip/SKILL.md # Knowledge lookup, draft/import, targeted edits
     └── review-and-score-trip/SKILL.md # Validation findings, 100-pt score, accepting findings
 ```
 
-## Installing in Claude Code
+## Installation and Usage
 
-Once published to a public GitHub repository (`ilayaraja97/vakiko-plugin`):
+See the [Vakiko docs](https://vakiko.app/docs).
 
-```text
-/plugin marketplace add ilayaraja97/vakiko-plugin
-/plugin install vakiko@vakiko
+## Building
+
+Run these from the repository root.
+
+```sh
+# Validate the Claude plugin and marketplace manifests
+claude plugin validate .
+
+# Try the local copy in Claude Code, for one session
+claude --plugin-dir .
+
+# Package the ChatGPT / Codex upload
+rm -f vakiko.zip
+zip -r -X vakiko.zip plugin.json mcp.json skills assets -x '*.DS_Store'
 ```
 
-## Publishing to Directories
-
-### Claude Directory
-
-1. Package or link the repository in the [Claude Developer Directory portal](https://claude.ai/directory/manage).
-2. Ensure `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json`, and `skills/*/SKILL.md` are at the repository root.
-
-### ChatGPT & Codex Plugin Directory
-
-1. Create a ZIP with `plugin.json`, `mcp.json`, `skills/`, and `assets/` at the archive root.
-2. Upload it through **With MCP** in the [OpenAI Plugins dashboard](https://platform.openai.com/plugins), using Vakiko's verified developer identity.
-3. Connect `https://mcp.vakiko.app/mcp`, complete the domain verification challenge shown in the dashboard, and scan the hosted tools.
-4. Run the five positive and three negative cases from `plugin.json` in ChatGPT. Record the actual workflow and add the reviewer-accessible video URL. Provide demo account access through the dashboard if sign-in is required.
-5. Resolve the dashboard findings and [submit the draft for review](https://developers.openai.com/plugins/deploy/submission).
+Submit through the [Claude Developer Directory portal](https://claude.ai/directory/manage) or the [OpenAI Plugins dashboard](https://platform.openai.com/plugins).
