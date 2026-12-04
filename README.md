@@ -16,7 +16,7 @@ vakiko-plugin/
 │   └── plugins/
 │       └── marketplace.json        # Local Codex/ChatGPT marketplace catalog
 ├── assets/
-│   └── logo/                       # Icons, logo & wordmark, for light and dark backgrounds
+│   └── logo/                       # Plugin icons, for light and dark backgrounds
 └── skills/
     ├── brainstorm-trip/SKILL.md    # Structured discovery & preference capture
     ├── plan-and-edit-trip/SKILL.md # Knowledge lookup, draft/import, targeted edits
