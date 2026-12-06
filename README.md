@@ -15,8 +15,6 @@ vakiko-plugin/
 ├── .agents/
 │   └── plugins/
 │       └── marketplace.json        # Local Codex/ChatGPT marketplace catalog
-├── assets/
-│   └── logo/                       # Plugin icons, for light and dark backgrounds
 └── skills/
     ├── brainstorm-trip/SKILL.md    # Structured discovery & preference capture
     ├── plan-and-edit-trip/SKILL.md # Knowledge lookup, draft/import, targeted edits
@@ -40,7 +38,7 @@ claude --plugin-dir .
 
 # Package the ChatGPT / Codex upload
 rm -f vakiko.zip
-zip -r -X vakiko.zip plugin.json mcp.json skills assets -x '*.DS_Store'
+zip -r -X vakiko.zip plugin.json mcp.json skills -x '*.DS_Store'
 ```
 
 Submit through the [Claude Developer Directory portal](https://claude.ai/directory/manage) or the [OpenAI Plugins dashboard](https://platform.openai.com/plugins).
