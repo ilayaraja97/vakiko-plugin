@@ -29,10 +29,6 @@
           "Help me turn my travel notes into a day-by-day itinerary.",
           "Check my itinerary for timing and transfer issues."
         ],
-        "logo": "./assets/logo/icon.png",
-        "logoDark": "./assets/logo/icon-dark.png",
-        "composerIcon": "./assets/logo/icon.png",
-        "composerIconDark": "./assets/logo/icon-dark.png",
         "privacyPolicyURL": "https://vakiko.app/privacy",
         "termsOfServiceURL": "https://vakiko.app/terms",
         "supportURL": "https://vakiko.app/support",
