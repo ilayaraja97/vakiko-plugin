@@ -1,6 +1,6 @@
 # Vakiko Plugin
 
-Official Vakiko plugin for Claude and ChatGPT. It connects to Vakiko's remote MCP server and bundles three workflow skills:
+Official Vakiko plugin for Claude. It connects to Vakiko's remote MCP server and bundles three workflow skills:
 
 - **brainstorm-trip**: structured travel discovery and preference capture.
 - **plan-and-edit-trip**: destination research, drafting or importing an itinerary, and targeted edits.

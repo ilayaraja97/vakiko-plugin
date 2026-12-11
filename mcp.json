@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "vakiko": {
-      "type": "streamable-http",
-      "url": "https://mcp.vakiko.app/mcp"
-    }
-  }
-}
