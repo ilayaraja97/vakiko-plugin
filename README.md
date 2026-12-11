@@ -1,44 +1,9 @@
 # Vakiko Plugin
 
-Official [Vakiko](https://vakiko.app) plugin for **Claude** and **ChatGPT / Codex**. Connects to Vakiko's remote MCP server (`https://mcp.vakiko.app/mcp`) and bundles workflow skills for travel brainstorming, itinerary planning and editing, and logistics checks and AI scoring.
+Official Vakiko plugin for Claude and ChatGPT. It connects to Vakiko's remote MCP server and bundles three workflow skills:
 
-## Contents
+- **brainstorm-trip**: structured travel discovery and preference capture.
+- **plan-and-edit-trip**: destination research, drafting or importing an itinerary, and targeted edits.
+- **review-and-score-trip**: logistics findings, a score out of 100, and accepting findings with a reason.
 
-```text
-vakiko-plugin/
-├── plugin.json                     # Root Agent Plugin manifest (ChatGPT / Codex)
-├── mcp.json                        # Remote MCP config (ChatGPT / Codex)
-├── .mcp.json                       # Remote MCP config (Claude / universal)
-├── .claude-plugin/
-│   ├── plugin.json                 # Claude plugin manifest
-│   └── marketplace.json            # Claude Code marketplace catalog
-├── .agents/
-│   └── plugins/
-│       └── marketplace.json        # Local Codex/ChatGPT marketplace catalog
-└── skills/
-    ├── brainstorm-trip/SKILL.md    # Structured discovery & preference capture
-    ├── plan-and-edit-trip/SKILL.md # Knowledge lookup, draft/import, targeted edits
-    └── review-and-score-trip/SKILL.md # Validation findings, 100-pt score, accepting findings
-```
-
-## Installation and Usage
-
-See the [Vakiko docs](https://vakiko.app/docs).
-
-## Building
-
-Run these from the repository root.
-
-```sh
-# Validate the Claude plugin and marketplace manifests
-claude plugin validate .
-
-# Try the local copy in Claude Code, for one session
-claude --plugin-dir .
-
-# Package the ChatGPT / Codex upload
-rm -f vakiko.zip
-zip -r -X vakiko.zip plugin.json mcp.json skills -x '*.DS_Store'
-```
-
-Submit through the [Claude Developer Directory portal](https://claude.ai/directory/manage) or the [OpenAI Plugins dashboard](https://platform.openai.com/plugins).
+For installation and usage, see the [Vakiko docs](https://vakiko.app/docs).

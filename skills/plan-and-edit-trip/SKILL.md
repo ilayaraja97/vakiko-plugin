@@ -29,4 +29,4 @@ Use Vakiko's knowledge base and planning tools to build and iterate on a structu
 - Respect `provenance_rules` in every response:
   - Facts are `sourced`, `unverified`, `stale`, or `not_checked`.
   - Prices are `live`, `estimate`, or `none`. **Never estimate a hotel or flight price.**
-- Never expose raw `trip_key` in user-facing text; share `trip.link` when linking to the trip.
+- Never expose raw `trip_key` in user-facing text; share the trip's `link` when linking to the trip.
